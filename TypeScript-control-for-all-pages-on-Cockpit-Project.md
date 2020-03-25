@@ -57,11 +57,6 @@
 - [ ] Poligon Timeslot Kapama
 - [ ] Poligon Bazlı Tanımlamalar
 - [ ] Bulunamayan Lokasyonlar
-
-- [ ] xxxxx
-- [ ] xxxxx
-
-- [ ] xxxxx
 ### Talepler
 - [x] Talepler
 ### Müşteri Deneyimi
