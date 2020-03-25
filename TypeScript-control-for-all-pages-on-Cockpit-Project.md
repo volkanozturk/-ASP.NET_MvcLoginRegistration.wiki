@@ -1,4 +1,4 @@
-# Cockpit TypeScript
+# Cockpit Project
 ---
 ### Ürün
 - [ ] Mağaza Ürün Sorgulama 
@@ -56,8 +56,8 @@
 - [ ] Mağazaya Poligon Tanımlama
 - [ ] Poligon Timeslot Kapama
 - [ ] Poligon Bazlı Tanımlamalar
+- [ ] Bulunamayan Lokasyonlar
 
-- [ ] xxxxx
 - [ ] xxxxx
 - [ ] xxxxx
 
@@ -70,6 +70,7 @@
 - [x] Tamim
 - [ ] Statepack
 - [x] Kullanıcılar
+- [x] Cockpit Playground
 
 
 
